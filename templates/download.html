@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %} Index Page {% endblock %} 
+
+{% block content %}
+
+<h1>Download Page</h1>
+
+
+<a href="{{ url_for('download', filename=filename) }}" style="padding: 10px; background-color: green; color: white; text-decoration: none; border-radius: 5px;" >Download</a>
+
+{% endblock %}

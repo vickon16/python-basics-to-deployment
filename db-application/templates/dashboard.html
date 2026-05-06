@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %} Dashboard Page {% endblock %} 
+
+{% block content %}
+
+<h1>Dashboard content</h1>
+
+{% if current_user.is_authenticated %}
+  <p>Logged in as {{ current_user.email }}</p>
+  <a href="{{ url_for('logout') }}">Logout</a>
+{% else %}
+  <p>You are not logged in</p>
+  <a href="{{ url_for('login') }}">Login</a>
+  <a href="{{ url_for('signup') }}">Sign Up</a>
+{% endif %}
+
+{% endblock %}

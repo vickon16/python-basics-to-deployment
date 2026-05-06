@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %} Index Page {% endblock %} 
+
+{% block content %}
+
+<h1>Index page content</h1>
+
+<ul>
+  <!-- Ginger 2 -->
+  {% for item in myList %} {% if item == 30 %}
+  <li style="color: red">{{ item }}</li>
+  {% else %}
+  <li>List: {{ item }}</li>
+  {% endif %} {% endfor %}
+</ul>
+
+<a href="{{ url_for('other') }}" >Other</a>
+
+{% endblock %}
